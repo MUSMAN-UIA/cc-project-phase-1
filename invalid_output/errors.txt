@@ -1,0 +1,13 @@
+Line 1: ERROR -> Invalid identifier pattern: invalidIdentifier
+Line 2: ERROR -> Invalid identifier pattern: MuMissingUnderscore
+Line 3: ERROR -> Malformed number: 0xG5
+Line 4: ERROR -> Malformed scientific number: 1.2e+
+Line 5: ERROR -> Malformed or unsupported decimal number: 45..7
+Line 6: ERROR -> Invalid escape sequence: "bad\qescape"
+Line 8: ERROR -> Unterminated string: "never closes
+Line 9: ERROR -> Invalid character literal: 'ab'
+Line 10: ERROR -> Invalid character literal: '\q'
+Line 11: ERROR -> Unknown symbol: ?
+Line 12: ERROR -> Incomplete or invalid operator: :
+Line 13: ERROR -> Incomplete or invalid operator: &
+Line 14: ERROR -> Malformed number: 0b1021

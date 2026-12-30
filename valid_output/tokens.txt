@@ -1,0 +1,178 @@
+Line 3: KEYWORD -> func
+Line 3: IDENTIFIER -> Mu_main [Length=7]
+Line 3: PUNCTUATION -> (
+Line 3: PUNCTUATION -> )
+Line 3: PUNCTUATION -> {
+Line 4: KEYWORD -> let
+Line 4: IDENTIFIER -> Mu_count [Length=8]
+Line 4: OPERATOR -> :=
+Line 4: INTEGER -> 3 [Value=3]
+Line 4: PUNCTUATION -> ;
+Line 5: KEYWORD -> let
+Line 5: IDENTIFIER -> Mu_limit [Length=8]
+Line 5: OPERATOR -> :=
+Line 5: SCIENTIFIC -> 1.25e+4
+Line 5: PUNCTUATION -> ;
+Line 6: KEYWORD -> let
+Line 6: IDENTIFIER -> Mu_total [Length=8]
+Line 6: OPERATOR -> :=
+Line 6: INTEGER -> 0 [Value=0]
+Line 6: PUNCTUATION -> ;
+Line 7: KEYWORD -> let
+Line 7: IDENTIFIER -> Mu_label [Length=8]
+Line 7: OPERATOR -> :=
+Line 7: STRING -> "Muhammad" [Length=8]
+Line 7: PUNCTUATION -> ;
+Line 8: KEYWORD -> let
+Line 8: IDENTIFIER -> Mu_initial [Length=10]
+Line 8: OPERATOR -> :=
+Line 8: CHARACTER -> 'M' [Length=1]
+Line 8: PUNCTUATION -> ;
+Line 9: KEYWORD -> let
+Line 9: IDENTIFIER -> Mu_newline [Length=10]
+Line 9: OPERATOR -> :=
+Line 9: STRING -> "line\nnext" [Length=9]
+Line 9: PUNCTUATION -> ;
+Line 10: KEYWORD -> let
+Line 10: IDENTIFIER -> Mu_tab [Length=6]
+Line 10: OPERATOR -> :=
+Line 10: STRING -> "tab\there" [Length=8]
+Line 10: PUNCTUATION -> ;
+Line 11: KEYWORD -> let
+Line 11: IDENTIFIER -> Mu_quote [Length=8]
+Line 11: OPERATOR -> :=
+Line 11: STRING -> "say\"hello" [Length=9]
+Line 11: PUNCTUATION -> ;
+Line 12: KEYWORD -> let
+Line 12: IDENTIFIER -> Mu_path [Length=7]
+Line 12: OPERATOR -> :=
+Line 12: STRING -> "C:\\docs" [Length=7]
+Line 12: PUNCTUATION -> ;
+Line 13: KEYWORD -> let
+Line 13: IDENTIFIER -> Mu_enabled [Length=10]
+Line 13: OPERATOR -> :=
+Line 13: BOOLEAN -> haan$
+Line 13: PUNCTUATION -> ;
+Line 14: KEYWORD -> let
+Line 14: IDENTIFIER -> Mu_disabled [Length=11]
+Line 14: OPERATOR -> :=
+Line 14: BOOLEAN -> nahin$
+Line 14: PUNCTUATION -> ;
+Line 15: KEYWORD -> let
+Line 15: IDENTIFIER -> Mu_max [Length=6]
+Line 15: OPERATOR -> :=
+Line 15: CONSTANT -> MAX@
+Line 15: PUNCTUATION -> ;
+Line 16: KEYWORD -> let
+Line 16: IDENTIFIER -> Mu_pi [Length=5]
+Line 16: OPERATOR -> :=
+Line 16: CONSTANT -> PI#
+Line 16: PUNCTUATION -> ;
+Line 17: KEYWORD -> muhammad$
+Line 17: PUNCTUATION -> ;
+Line 18: KEYWORD -> muhammad@
+Line 18: PUNCTUATION -> ;
+Line 19: KEYWORD -> roll005
+Line 19: PUNCTUATION -> ;
+Line 20: KEYWORD -> usman#
+Line 20: PUNCTUATION -> ;
+Line 21: KEYWORD -> agar
+Line 21: PUNCTUATION -> (
+Line 21: IDENTIFIER -> Mu_count [Length=8]
+Line 21: OPERATOR -> >=
+Line 21: INTEGER -> 3 [Value=3]
+Line 21: PUNCTUATION -> )
+Line 21: PUNCTUATION -> {
+Line 22: KEYWORD -> likho
+Line 22: PUNCTUATION -> (
+Line 22: IDENTIFIER -> Mu_label [Length=8]
+Line 22: PUNCTUATION -> )
+Line 22: PUNCTUATION -> ;
+Line 23: PUNCTUATION -> }
+Line 24: KEYWORD -> warna
+Line 24: PUNCTUATION -> {
+Line 25: KEYWORD -> print
+Line 25: PUNCTUATION -> (
+Line 25: STRING -> "less" [Length=4]
+Line 25: PUNCTUATION -> )
+Line 25: PUNCTUATION -> ;
+Line 26: PUNCTUATION -> }
+Line 27: KEYWORD -> if
+Line 27: PUNCTUATION -> (
+Line 27: IDENTIFIER -> Mu_enabled [Length=10]
+Line 27: OPERATOR -> &&
+Line 27: IDENTIFIER -> Mu_count [Length=8]
+Line 27: OPERATOR -> >=
+Line 27: INTEGER -> 1 [Value=1]
+Line 27: PUNCTUATION -> )
+Line 27: PUNCTUATION -> {
+Line 28: IDENTIFIER -> Mu_total [Length=8]
+Line 28: OPERATOR -> :=
+Line 28: IDENTIFIER -> Mu_total [Length=8]
+Line 28: OPERATOR -> +
+Line 28: INTEGER -> 1 [Value=1]
+Line 28: PUNCTUATION -> ;
+Line 29: PUNCTUATION -> }
+Line 30: KEYWORD -> if
+Line 30: PUNCTUATION -> (
+Line 30: IDENTIFIER -> Mu_total [Length=8]
+Line 30: OPERATOR -> <=>
+Line 30: IDENTIFIER -> Mu_count [Length=8]
+Line 30: PUNCTUATION -> )
+Line 30: PUNCTUATION -> {
+Line 31: KEYWORD -> print
+Line 31: PUNCTUATION -> (
+Line 31: STRING -> "custom comparator" [Length=17]
+Line 31: PUNCTUATION -> )
+Line 31: PUNCTUATION -> ;
+Line 32: PUNCTUATION -> }
+Line 33: KEYWORD -> while
+Line 33: PUNCTUATION -> (
+Line 33: IDENTIFIER -> Mu_count [Length=8]
+Line 33: OPERATOR -> >=
+Line 33: INTEGER -> 1 [Value=1]
+Line 33: PUNCTUATION -> )
+Line 33: PUNCTUATION -> {
+Line 34: IDENTIFIER -> Mu_total [Length=8]
+Line 34: OPERATOR -> :=
+Line 34: IDENTIFIER -> Mu_total [Length=8]
+Line 34: OPERATOR -> +
+Line 34: IDENTIFIER -> Mu_count [Length=8]
+Line 34: PUNCTUATION -> ;
+Line 35: IDENTIFIER -> Mu_count [Length=8]
+Line 35: OPERATOR -> :=
+Line 35: INTEGER -> 0 [Value=0]
+Line 35: PUNCTUATION -> ;
+Line 36: PUNCTUATION -> }
+Line 37: KEYWORD -> for
+Line 37: PUNCTUATION -> (
+Line 37: IDENTIFIER -> Mu_index [Length=8]
+Line 37: OPERATOR -> :=
+Line 37: INTEGER -> 3 [Value=3]
+Line 37: PUNCTUATION -> ;
+Line 37: IDENTIFIER -> Mu_index [Length=8]
+Line 37: OPERATOR -> >=
+Line 37: INTEGER -> 1 [Value=1]
+Line 37: PUNCTUATION -> ;
+Line 37: IDENTIFIER -> Mu_index [Length=8]
+Line 37: OPERATOR -> :=
+Line 37: INTEGER -> 0 [Value=0]
+Line 37: PUNCTUATION -> )
+Line 37: PUNCTUATION -> {
+Line 38: KEYWORD -> dohrao
+Line 38: PUNCTUATION -> ;
+Line 39: KEYWORD -> likho
+Line 39: PUNCTUATION -> (
+Line 39: STRING -> "loop" [Length=4]
+Line 39: PUNCTUATION -> )
+Line 39: PUNCTUATION -> ;
+Line 40: PUNCTUATION -> }
+Line 41: KEYWORD -> let
+Line 41: IDENTIFIER -> Mu_answer [Length=9]
+Line 41: OPERATOR -> :=
+Line 41: SCIENTIFIC -> 9e2
+Line 41: PUNCTUATION -> ;
+Line 42: KEYWORD -> return
+Line 42: IDENTIFIER -> Mu_answer [Length=9]
+Line 42: PUNCTUATION -> ;
+Line 43: PUNCTUATION -> }

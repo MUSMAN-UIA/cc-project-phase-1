@@ -1,0 +1,1 @@
+Line 7: STRING -> "short" [Length=5]

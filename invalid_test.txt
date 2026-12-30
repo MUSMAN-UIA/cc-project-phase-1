@@ -1,0 +1,14 @@
+invalidIdentifier
+MuMissingUnderscore
+0xG5
+1.2e+
+45..7
+"bad\qescape"
+"short"
+"never closes
+'ab'
+'\q'
+?
+:
+&
+0b1021

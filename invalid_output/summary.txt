@@ -1,0 +1,10 @@
+MuLex lexical analysis summary (invalid_test.txt)
+Keywords: 0
+Identifiers: 0
+Numeric literals: 0
+String/character literals: 1
+Boolean literals/constants: 0
+Operators: 0
+Punctuations: 0
+Comments ignored: 0
+Lexical errors: 13

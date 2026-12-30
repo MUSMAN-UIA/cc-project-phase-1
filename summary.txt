@@ -1,0 +1,10 @@
+MuLex lexical analysis summary (mini_program.txt)
+Keywords: 33
+Identifiers: 33
+Numeric literals: 13
+String/character literals: 9
+Boolean literals/constants: 4
+Operators: 29
+Punctuations: 65
+Comments ignored: 7
+Lexical errors: 2

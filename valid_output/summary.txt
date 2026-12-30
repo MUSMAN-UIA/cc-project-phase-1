@@ -1,0 +1,10 @@
+MuLex lexical analysis summary (valid_test.txt)
+Keywords: 31
+Identifiers: 32
+Numeric literals: 12
+String/character literals: 9
+Boolean literals/constants: 4
+Operators: 27
+Punctuations: 63
+Comments ignored: 2
+Lexical errors: 0

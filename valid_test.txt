@@ -1,0 +1,43 @@
+// Muhammad Usman — MuLex Phase 1 sample
+@@ custom comment verifies V is odd
+func Mu_main() {
+  let Mu_count := 3;
+  let Mu_limit := 1.25e+4;
+  let Mu_total := 0;
+  let Mu_label := "Muhammad";
+  let Mu_initial := 'M';
+  let Mu_newline := "line\nnext";
+  let Mu_tab := "tab\there";
+  let Mu_quote := "say\"hello";
+  let Mu_path := "C:\\docs";
+  let Mu_enabled := haan$;
+  let Mu_disabled := nahin$;
+  let Mu_max := MAX@;
+  let Mu_pi := PI#;
+  muhammad$;
+  muhammad@;
+  roll005;
+  usman#;
+  agar (Mu_count >= 3) {
+    likho(Mu_label);
+  }
+  warna {
+    print("less");
+  }
+  if (Mu_enabled && Mu_count >= 1) {
+    Mu_total := Mu_total + 1;
+  }
+  if (Mu_total <=> Mu_count) {
+    print("custom comparator");
+  }
+  while (Mu_count >= 1) {
+    Mu_total := Mu_total + Mu_count;
+    Mu_count := 0;
+  }
+  for (Mu_index := 3; Mu_index >= 1; Mu_index := 0) {
+    dohrao;
+    likho("loop");
+  }
+  let Mu_answer := 9e2;
+  return Mu_answer;
+}

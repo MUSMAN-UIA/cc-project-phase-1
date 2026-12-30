@@ -1,0 +1,2 @@
+Line 61: ERROR -> Invalid identifier pattern: invalidName
+Line 64: ERROR -> Malformed scientific number: 1.2e+
